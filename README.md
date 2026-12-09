@@ -115,7 +115,7 @@
 ###
 
 <div data-importer="socials" align="center">
-  <a href="www.linkedin.com/in/luiz-fernando-ssj16" target="_blank">
+  <a href="https://www.linkedin.com/in/luiz-fernando-ssj16" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
   <a href="https://discord.com/users/432372629458911237" target="_blank">
@@ -124,7 +124,7 @@
   <a href="https://open.spotify.com/user/31w4pvslvf5pjnnavuovcusryrvi?si=c5ed6d247c2d4236" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Spotify&logo=spotify&label=&color=000000&logoColor=1DB954&labelColor=&style=for-the-badge" height="25" alt="spotify logo"  />
   </a>
-  <a href="luiz.f.pereira.r@gmail.com" target="_blank">
+  <a href="mailto:luiz.f.pereira.r@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
 </div>
