@@ -118,7 +118,7 @@
   <a href="https://portfolio-luizssj21.vercel.app" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Portf%C3%B3lio&logo=vercel&label=&color=E11D48&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="portfolio"  />
   </a>
-  <a href="https://www.linkedin.com/in/luiz-fernando-ssj16" target="_blank">
+  <a href="https://www.linkedin.com/in/luiz-fernando-ssj16/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
   <a href="https://discord.com/users/432372629458911237" target="_blank">
